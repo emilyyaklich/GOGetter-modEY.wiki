@@ -18,6 +18,10 @@ Things before starting:
 Then can run `run_gg.sh` which will run BLAST, `parse_best_hits.py` and `make_tables.py`
 - `sbatch run_gg.sh /path/to/directory/with/databases/`
 
+**Note**: depending on how your transcripts are named in the original input fasta file, line 65 of `make_tables.py` may have to change to parse the geneID:
+    - `best_hits_subset['Query'] = best_hits_subset['Query'].str.extract(r'([^\::]+)')`
+    - ex. my transcripts are named like: `g1.t1::Ha412HOChr01:186-5412` and so that line of code parses them to just be `g1.t1`
+
 The output from this will be:
 - `ha412_transcript_b3.fasta.blast` which is the blast run
 - `ha412_transcript_b3.fasta.blast.besthits.tsv` which are the best hits from the blast run (output of `parse_best_hits.py`) 
