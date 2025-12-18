@@ -1,0 +1,1 @@
+Here is a usage example for utilizing GOGetter to get gene-GO mapping in *Helianthus annuus*. 
