@@ -1,4 +1,4 @@
-Here is a usage example for utilizing GOGetter to get gene-GO mapping in *Helianthus annuus*. 
+Here is a usage example for utilizing GOGetter to get gene-GO mapping in *Helianthus annuus* with a slurm workload manager. 
 
 Things before starting:
 
