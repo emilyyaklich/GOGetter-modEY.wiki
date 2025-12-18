@@ -21,6 +21,7 @@ Then can run `run_gg.sh` which will run BLAST, `parse_best_hits.py` and `make_ta
 **Note**: depending on how your transcripts are named in the original input fasta file, line 65 of `make_tables.py` may have to change to parse the geneID:
     - `best_hits_subset['Query'] = best_hits_subset['Query'].str.extract(r'([^\::]+)')`
     - ex. my transcripts are named like: `g1.t1::Ha412HOChr01:186-5412` and so that line of code parses them to just be `g1.t1`
+        - if you don't want the gene name parse, you can just comment this line out. I wanted to cleanup the names in mine. 
 
 The output from this will be:
 - `ha412_transcript_b3.fasta.blast` which is the blast run
