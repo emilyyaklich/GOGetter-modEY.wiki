@@ -3,8 +3,8 @@ Here is a usage example for utilizing GOGetter to get gene-GO mapping in *Helian
 Things before starting:
 
 - clone repo
-- fasta file of transcripts from species of interest
-    - `ha412_transcript_b3.fasta`
+- fasta file of CDS from species of interest
+    - `Ha412HO_v2_cds.fasta`
 - python env configured 
     - `environment.yml` in this repo contains the dependencies that I ran this analysis with. 
 - Databases downloaded from TAIR
@@ -24,10 +24,10 @@ Then can run `run_gg.sh` which will run BLAST, `parse_best_hits.py` and `make_ta
     * if you don't want the gene name parsed, you can just comment this line out. I wanted to cleanup the names in mine. 
 
 The output from this will be:
-- `ha412_transcript_b3.fasta.blast` which is the blast run
-- `ha412_transcript_b3.fasta.blast.besthits.tsv` which are the best hits from the blast run (output of `parse_best_hits.py`) 
-- `ha412_transcript_b3.fasta.blast.besthits.tsv.genes_to_GO_terms.tsv` which is the GO mapping file I wrote code to generate (output of `make_tables.py`)
+- `Ha412HO_v2_cds.fasta.blast` which is the blast run
+- `Ha412HO_v2_cds.fasta.blast.besthits.tsv` which are the best hits from the blast run (output of `parse_best_hits.py`) 
+- `Ha412HO_v2_cds.fasta.blast.besthits.tsv.genes_to_GO_terms.tsv` which is the GO mapping file I wrote code to generate (output of `make_tables.py`)
     - The output can be renamed to whatever works
 - Four frequency count .tsv files from original GO getter output (see README for their documentation) (output of `make_tables.py`)
 
-At this point, the mapping file of geneIDs to GO terms is created `ha412_transcript_b3.fasta.blast.besthits.tsv.genes_to_GO_terms.tsv`, but you can continue running GOGetter with `merge_and_viz.py` (see README for their documentation) if desired. 
+At this point, the mapping file of geneIDs to GO terms is created `Ha412HO_v2_cds.fasta.blast.besthits.tsv.genes_to_GO_terms.tsv`, but you can continue running GOGetter with `merge_and_viz.py` (see README for their documentation) if desired. 
